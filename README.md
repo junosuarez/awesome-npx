@@ -59,6 +59,9 @@ you can even use `npx` to view this list of `awesome-npx` tools:
 ### [pa11y](https://github.com/pa11y/pa11y) - check websites for accessibility issues
 `npx pa11y http://example.com`
 
+### [pawmode](https://github.com/daxaur/openpaw) - personal assistant wizard for Claude Code with 39+ skills including email, notes, smart home, focus mode, and scheduling
+`npx pawmode`
+
 ### [shx](https://github.com/shelljs/shx) - portable shell commands like ls, cp, rm
 `npx shx ls`
 `npx shx rm -rf /tmp`
