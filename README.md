@@ -66,6 +66,9 @@ you can even use `npx` to view this list of `awesome-npx` tools:
 ### [strip-ansi-cli](https://github.com/chalk/strip-ansi-cli) - remove terminal color codes from piped text
 `echo -e "\033[33m hello" | npx strip-ansi-cli`
 
+### [bgpt-mcp](https://github.com/connerlambden/bgpt-mcp) - search scientific papers with structured experimental data from full-text studies
+`npx bgpt-mcp`
+
 
 ## 🐢🚀 node.js development
 
