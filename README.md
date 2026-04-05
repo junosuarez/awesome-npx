@@ -63,6 +63,14 @@ you can even use `npx` to view this list of `awesome-npx` tools:
 `npx shx ls`
 `npx shx rm -rf /tmp`
 
+### [overloop-cli](https://github.com/sortlist/overloop-cli) - AI-powered outbound sales engine: source contacts, run email + LinkedIn campaigns, manage conversations
+`npx overloop-cli search --title "CTO" --country "US" --limit 50`
+`npx overloop-cli enroll --campaign my-campaign --list leads.json`
+
+### [signals-sortlist-cli](https://github.com/sortlist/signals-cli) - monitor B2B intent signals: LinkedIn engagement, job changers, funding events, keyword posters
+`npx signals-sortlist-cli track --keyword "hiring SDR" --output json`
+`npx signals-sortlist-cli watch --company "acme-inc"`
+
 ### [strip-ansi-cli](https://github.com/chalk/strip-ansi-cli) - remove terminal color codes from piped text
 `echo -e "\033[33m hello" | npx strip-ansi-cli`
 
